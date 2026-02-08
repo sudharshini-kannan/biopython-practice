@@ -1,0 +1,4 @@
+Total reads: 2
+Passed reads: 2
+Average length: 10.00
+Average quality: 39.50
