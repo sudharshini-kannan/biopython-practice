@@ -1,0 +1,2 @@
+gene1	gi|2021938309|gb|CP051243.1| Flavobacteriales bacterium isolate ih4 chromosome	Score:42.0
+gene2	gi|3017524804|emb|OZ273943.1| Turdus pilaris genome assembly, chromosome: 5	Score:43.0
